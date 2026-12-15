@@ -4,40 +4,26 @@ import LogoWall from "../components/logoWall.astro";
 import SkillsList from "../React/SkillsList.tsx";
 ---
 
-<section class="text-[var(--white)] mt-12 md:mt-0" id="home">
-  <div class="max-w-5xl mx-auto space-y-8 md:py-36 pb-14">
-    <div class="text-left space-y-4">
-      <p class="text-md md:text-lg text-[var(--white-icon)] shiny-white">
-        Hola, soy José Manuel González Benito
+<section class="text-[var(--white)]" id="home">
+  <div class="max-w-5xl mx-auto space-y-12 pt-28 md:pt-36 pb-16">
+    <div>
+      <p class="text-lg font-medium mb-5">José Manuel González Benito</p>
+      <h1 lang="en" class="text-[clamp(2rem,7.6vw,5.75rem)] font-semibold tracking-[-0.055em] leading-[1.03] text-white">
+        Forward Deployed<br /><span class="text-[var(--sec)]">Engineer</span>
+      </h1>
+      <p class="mt-7 max-w-3xl text-lg md:text-2xl leading-relaxed text-white">
+        Trabajo con los equipos del cliente para entender cómo operan, diseñar
+        la solución y llevarla a producción junto al equipo de desarrollo.
       </p>
-      <div
-        class="flex flex-col lg:flex-row lg:items-center space-y-4 lg:space-y-0 lg:space-x-8 md:gap-4"
-      >
-        <h1
-          class="text-[var(--white)] text-5xl md:text-6xl font-medium text-pretty leading-none"
-        >
-          Arquitecto <br /> Software
-        </h1>
-        <p class="text-md md:text-2xl text-[var(--white-icon)]">
-          Diseño y evoluciono soluciones empresariales con foco en
-          <span class="text-[var(--sec)] shiny-sec">arquitectura</span>,
-          análisis funcional, coordinación técnica de equipos e IA aplicada al
-          ciclo de desarrollo.
-        </p>
-      </div>
-
-      <div class="max-w-3xl pt-4">
-        <p class="text-[var(--white-icon)] text-lg leading-relaxed">
-          Con más de 20 años de trayectoria, he liderado la evolución
-          tecnológica de sistemas críticos, desde soluciones de movilidad
-          pioneras hasta arquitecturas financieras homologadas. Aplico IA de
-          forma práctica para acelerar análisis, documentación,
-          implementación y revisión técnica, manteniendo criterios de calidad,
-          seguridad y mantenibilidad.
-        </p>
-      </div>
-
-      <div class="flex justify-start gap-2 pt-3 md:pt-6">
+      <p class="mt-4 max-w-3xl leading-relaxed text-zinc-300">
+        Llevo más de 20 años desarrollando software para movilidad y sistemas
+        críticos. Combino arquitectura y programación con la coordinación técnica
+        de equipos. Uso IA para analizar requisitos, documentar decisiones y revisar código.
+      </p>
+      <div class="flex flex-wrap items-center gap-2 mt-7">
+        <a href="#projects" class="rounded-xl bg-[#bd9aff] hover:bg-[#d2bbff] text-black font-semibold px-5 py-4">Ver proyectos ↓</a>
+        <a href="#contact" class="rounded-xl border border-zinc-600 hover:border-white px-5 py-4 text-white">Hablemos</a>
+        <div class="flex gap-2">
         <a
           target="_blank"
           href="https://github.com/magobejm"
@@ -90,8 +76,25 @@ import SkillsList from "../React/SkillsList.tsx";
             ></path>
           </svg>
         </a>
+        </div>
       </div>
     </div>
+
+    <article class="border-y border-white/15 py-8 grid md:grid-cols-3 gap-5">
+      <div>
+        <p class="text-sm tracking-widest uppercase text-[#bd9aff]">Caso destacado</p>
+        <h2 class="mt-2 text-3xl font-semibold">TPV ONCE</h2>
+      </div>
+      <div class="md:col-span-2">
+        <h3 class="text-xl font-medium text-white">¿Cómo mantener un parque de terminales accesibles a distancia?</h3>
+        <p class="mt-3 text-zinc-300 leading-relaxed">
+          En Android separamos la voz, la impresión y la lectura de periféricos
+          en servicios independientes. Con una API y una consola web, el equipo
+          de soporte puede revisar alertas y distribuir actualizaciones por grupos de terminales.
+        </p>
+        <a href="/proyectos/tpv-once/" class="inline-block mt-4 text-[#bd9aff] hover:underline">Explorar la arquitectura del TPV →</a>
+      </div>
+    </article>
 
     <LogoWall />
 
